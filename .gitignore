@@ -1,0 +1,6 @@
+out/
+dist/
+installer/
+*.class
+*.jar
+*.exe
