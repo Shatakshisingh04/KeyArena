@@ -14,7 +14,6 @@ import javax.imageio.ImageIO;
 
 /** Run once: creates resources/logo.png and resources/icon.ico from AppLogo. */
 public class IconMaker {
-
     public static void main(String[] args) {
         try {
             Files.createDirectories(Paths.get("resources"));
